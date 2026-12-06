@@ -1,0 +1,1 @@
+I rolled back the deploy. Unfortunately I rolled it back to a version from before the company existed, so technically the outage predates us.
